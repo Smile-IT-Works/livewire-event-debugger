@@ -18,13 +18,13 @@ composer require smileitworks/livewire-event-debugger --dev
 
 ## Configuration
 
-Publish the config file:
+Publish the config file (optional, but recommended):
 
 ```bash
 php artisan vendor:publish --tag=livewire-event-debugger-config
 ```
 
-Publish the assets (JavaScript file):
+**Note:** The JavaScript assets are automatically served from the vendor directory. If you prefer to serve them from your `public` directory (e.g., for CDN distribution), you can publish them:
 
 ```bash
 php artisan vendor:publish --tag=livewire-event-debugger-assets

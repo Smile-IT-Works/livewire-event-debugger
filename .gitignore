@@ -2,6 +2,7 @@
 /.idea
 /.vscode
 composer.lock
+coverage
 .phpunit.result.cache
 .phpunit.cache
-coverage
+RELEASE_WORKFLOW.md
